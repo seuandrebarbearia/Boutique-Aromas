@@ -1899,18 +1899,6 @@ main,
   margin: 0;
 }
 
-.footer-address {
-  display: flex;
-  align-items: flex-start;
-  gap: 8px;
-}
-
-.footer-address-icon {
-  flex: none;
-  margin-top: 2px;
-  color: var(--olive-dark);
-}
-
 .footer-whatsapp {
   margin-top: 6px;
 }
